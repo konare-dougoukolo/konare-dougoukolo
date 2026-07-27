@@ -37,8 +37,3 @@ modelling, interpretability, and deployment — with a focus on results that are
 - 🎓 MSc in Data Science & Business Analytics
 - 🌍 Based in Mali, open to data analyst / data scientist opportunities
 - 🔍 Interested in explainable ML, NLP, and applied research for social impact
-
-<!--
-Tip: the links above use konare-dougoukolo as a placeholder — they will be set to your
-real GitHub username automatically when this profile is published.
--->
