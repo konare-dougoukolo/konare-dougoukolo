@@ -20,6 +20,7 @@ modelling, interpretability, and deployment — with a focus on results that are
 | [**NLP Toxic Comment Pipeline**](https://github.com/konare-dougoukolo/nlp-toxic-comment-pipeline) | Spelling correction + toxic-comment classification on the Jigsaw dataset | TF-IDF · **macro-F1 0.88** · Gradio demo |
 | [**Telecom Churn Prediction**](https://github.com/konare-dougoukolo/telecom-churn-prediction) | Predicts customer churn to power retention | SMOTE · 3 models · **ROC-AUC 0.84** |
 | [**Loan Approval Prediction (SAS)**](https://github.com/konare-dougoukolo/sas-loan-approval-prediction) | End-to-end analytics pipeline built entirely in SAS | Base SAS · macros · **PROC LOGISTIC (c = 0.79)** · ODS reporting |
+| [**Superstore Sales BI Dashboard**](https://github.com/konare-dougoukolo/superstore-bi-dashboard) | Diagnostic BI dashboard on retail sales performance | SAP Lumira Discovery · **discount & margin analysis** · costed recommendations |
 
 ---
 
@@ -28,7 +29,7 @@ modelling, interpretability, and deployment — with a focus on results that are
 **Languages:** Python · SQL · SAS · R
 **ML / Data:** scikit-learn · XGBoost · TensorFlow / Keras · pandas · NumPy
 **Interpretability & NLP:** SHAP · NLTK · TF-IDF
-**Visualisation & Apps:** matplotlib · seaborn · Gradio · Tableau
+**BI & Visualisation:** SAP Lumira Discovery · Tableau · matplotlib · seaborn · Gradio
 **SAS:** Base SAS · PROC SQL · SAS Macros · PROC LOGISTIC · ODS reporting
 **Tools:** Jupyter · Git · PostgreSQL
 
